@@ -273,3 +273,5 @@ def formatted_percentage(percentage: float) -> str:
     assert percentage >= 0.0
     assert percentage <= 100.0
     return f"{percentage:.01f}"
+
+# updated 2021-03-17T06:58:20
