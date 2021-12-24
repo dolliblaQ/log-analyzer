@@ -207,3 +207,5 @@ To get pygount's current version number, run:
 ```bash
 $ pygount --version
 ```
+
+# updated 2021-12-24T09:50:24
