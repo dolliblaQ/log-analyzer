@@ -85,3 +85,5 @@ For certain corner cases, pygount gives more accurate results because it actuall
 Pygount is slower than most other tools. Partially, this is due to actually lexing instead of just scanning the code. Partially, because other tools can use statically compiled languages such as Java or C, which are generally faster than dynamic languages. For many applications though, pygount should be "fast enough", especially when running as an asynchronous step during a continuous integration build.
 
 # updated 2022-05-04T00:43:48
+
+# updated 2022-04-21T14:08:21
