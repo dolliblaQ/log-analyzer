@@ -514,3 +514,5 @@ class DuplicatePoolTest(TempFolderTest):
 def test_can_detect_markup_file(suffix, expected_result):
     source_path = f"some_file_name.{suffix}"
     assert is_markup_file(source_path) == expected_result
+
+# updated 2024-10-12T17:42:46
