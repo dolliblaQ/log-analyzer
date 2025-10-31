@@ -135,3 +135,5 @@ def test_can_detect_utf16_as_non_binary():
         utf16_file.flush()
         utf16_file.seek(0)
         assert not is_binary_file(utf16_file.name)
+
+# updated 2025-10-31T08:30:28
